@@ -5,7 +5,7 @@ export default function Logo({ size = 30 }) {
     <img
       className="logomark"
       src={logoIcon}
-      alt="Timely"
+      alt="PhasorGrid"
       style={{ height: size, width: "auto", display: "block" }}
     />
   );
